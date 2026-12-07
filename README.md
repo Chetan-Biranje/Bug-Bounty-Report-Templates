@@ -28,3 +28,7 @@ Part of the [SHADEX Research Portfolio](https://github.com/Chetan-Biranje/SHADEX
 4. Run the duplicate and scope checklist, then submit.
 
 These are working notes, not guarantees. Triage rules differ by program and platform.
+
+## First contribution
+
+Read the [contribution guide](CONTRIBUTING.md) and start with [this documentation issue](https://github.com/Chetan-Biranje/Bug-Bounty-Report-Templates/issues/1). See [LICENSE](LICENSE) for Apache 2.0 and [NOTICE](NOTICE) for attribution.
